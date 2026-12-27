@@ -1,0 +1,66 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="820" height="156" viewBox="0 0 820 156" role="img" aria-labelledby="title">
+<title id="title">sedyh</title>
+<style>
+@media (prefers-reduced-motion: no-preference){
+.leg{animation:run 1.04s linear infinite}
+.arm{animation:swing 1.04s ease-in-out infinite}
+.far{animation-delay:-0.52s}
+.body{animation:bob 0.52s ease-in-out -0.3328s infinite}
+@keyframes run{
+0%,100%{transform:translate(1.68px,1.95px) rotate(-25deg)}
+18%{transform:translate(0,1.95px) rotate(0)}
+36%{transform:translate(-1.68px,1.95px) rotate(37deg)}
+45%{transform:translate(-2.16px,1.19px) rotate(55deg)}
+53%{transform:translate(-2.03px,.91px) rotate(56deg)}
+61%{transform:translate(-1.32px,1.01px) rotate(39deg)}
+72%{transform:translate(.04px,1.19px) rotate(0)}
+83%{transform:translate(1.35px,1.21px) rotate(-21deg)}
+93%{transform:translate(1.97px,1.28px) rotate(-29deg)}
+}
+@keyframes swing{0%,100%{transform:rotate(42deg)}50%{transform:rotate(-46deg)}}
+@keyframes bob{0%,100%{transform:translateY(.17px)}50%{transform:translateY(-.55px)}}
+.carrot{animation:collect 2.08s linear infinite}
+.next{animation-delay:-1.04s}
+.muzzle{transform-origin:18px 18px;animation:bite 1.04s ease-in-out infinite}
+@keyframes collect{
+0%,100%{transform:translate(0,0) scale(1);opacity:1}
+7%{transform:translate(-.91px,0) scale(.94)}
+17%{transform:translate(-2.53px,-.06px) scale(.7)}
+26%{transform:translate(-4.34px,-.18px) scale(.39)}
+34%{transform:translate(-6.08px,-.31px) scale(.15);opacity:1}
+37.5%{transform:translate(-6.75px,-.38px) scale(0);opacity:0}
+60%{transform:translate(3.2px,0) scale(0);opacity:0}
+68%{transform:translate(4px,0) scale(.22);opacity:1}
+75%{transform:translate(3.57px,0) scale(.46)}
+86%{transform:translate(2.06px,0) scale(.8)}
+94%{transform:translate(.86px,0) scale(.96)}
+}
+@keyframes bite{
+0%,58%,95%,100%{transform:translate(0,0) scale(1)}
+69%{transform:translate(.24px,0) scale(1.04,.94)}
+76%{transform:translate(.12px,.17px) scale(1.11,1.12)}
+84%{transform:translate(0,-.04px) scale(.98,.91)}
+}
+.word path{transform-box:fill-box;transform-origin:50% 70%;animation:pop 3.12s ease-out infinite}
+@keyframes pop{
+0%,16%,100%{transform:scale(1)}
+3.5%{transform:scale(1.018,.956)}
+7.5%{transform:scale(1.024,1.052)}
+11.5%{transform:scale(.994,.985)}
+}
+
+}
+#still:target *{animation:none}
+</style>
+<g transform="translate(163 128) scale(5.75)"><g stroke="#0b1621" stroke-width=".27" stroke-linejoin="round"><g transform="translate(3.35 0)"><path class="leg far" transform="translate(-2.08 1.02) rotate(55)" fill="#a8bdce" d="M-.49-4.65C-.48-2.57-.65.02 0 .02S.48-2.57.49-4.65Z"/></g><g transform="translate(-1.6 0)"><path class="leg" transform="translate(1.68 1.95) rotate(-25)" fill="#fff" d="M-.49-4.65C-.48-2.57-.65.02 0 .02S.48-2.57.49-4.65Z"/></g><g class="body"><g transform="rotate(7 1 0)"><g transform="translate(7.9 -6.84)"><path class="arm far" transform="rotate(-46)" fill="#a8bdce" d="M-.41 0C-.42 1.1-.58 3.08 0 3.08S.42 1.1.41 0Z"/></g><g transform="rotate(10) translate(-11.5 -30.65)"><path fill="#fff" d="M16.96,13.67C16.96,13.67,18.83,12.85,19.63,15.36C20.46,17.93,18.07,19.07,18.07,19.07C17.7,17.27,15.83,14.23,16.96,13.67Z"/><ellipse cx="19.75" cy="15.68" rx=".45" ry=".58" fill="#0b1621" stroke="none"/><path fill="#72c6cd" d="M13.77,11.68C13.8,11.57,13.81,11.44,13.96,11.38C14.33,11.25,14.96,11.63,15.02,11.9C15.05,11.99,14.96,12.08,14.86,12.11M5.86,27.32C5.86,27.32,4.68,27.28,4.56,27.68C4.44,28.08,4.84,28.39,5.17,28.43C5.5,28.48,6.33,28.01,6.33,28.01Z"/><path fill="#91d6d6" d="M10.87,30.75C10.87,30.75,15.64,30.32,17.43,28.1C19.23,25.88,18.24,16.01,18.24,16.01C18.24,16.01,16.35,11.19,11.76,11.47C7.18,11.76,5.91,13.46,5.29,15.68C4.68,17.9,4.35,19.74,5.62,21.82C6.9,23.9,5.68,25.18,5.76,26.73C5.86,28.48,9.26,30.7,10.87,30.75Z"/><path fill="#54a9b5" d="M6.13 27.68C7.28 29.08 9.27 30.46 10.87 30.54C12.42 30.28 15.92 29.64 17.27 27.98C18.42 26.38 18.34 20.48 18.25 18.07L17.67 19.1C17.38 22.8 16.42 25.95 14.29 27.23C12.36 28.55 8.53 29.41 6.13 27.68" stroke="none"/><path fill="#ccf5ec" d="M5.12 17.94Q5.68 11.76 11.29 11.68Q6.89 12.22 5.12 17.94" stroke="none"/><path fill="#88d7d0" d="M9.98,12.22C9.94,12.22,9.89,12.23,9.85,12.24C9.4,12.32,9.01,12.76,9.08,13.32C9.2,13.91,9.83,14.1,10.29,14.3C10.35,14.05,10.31,13.38,11.04,12.88C10.93,12.77,10.83,12.67,10.73,12.58C10.48,12.35,10.27,12.21,9.98,12.22Z"/><path fill="none" d="M10.23,13.07C10.23,13.07,10.09,12.89,9.97,12.82C9.74,12.7,9.61,13.09,9.64,13.15C9.72,13.3,10.22,13.49,10.42,13.53"/><g class="muzzle"><path fill="#fff" d="M18.07,19.07C18.07,19.07,18.29,19.69,18.42,19.82C18.56,19.96,19.04,19.82,19.13,19.64C19.21,19.45,18.81,18.8,18.81,18.8M18.81,18.8C18.81,18.8,19.02,19.42,19.16,19.55C19.26,19.57,19.43,19.4,19.47,19.34C19.51,19.26,19.18,18.57,19.18,18.57ZM17.06,18.55C17.06,18.55,17.28,19.43,18.71,18.77C19.12,18.58,20.03,18.13,19.82,17.49C19.45,16.61,18.76,16.87,18.46,16.96C17.39,17.31,16.92,17.83,17.06,18.55Z"/></g>
+<ellipse rx=".85" ry=".67" transform="translate(18.4 16.74) rotate(-22)" fill="#0b1621"/><circle cx="13.34" cy="17.63" r="3.24" stroke="none" fill="#54a9b5"/><circle cx="13.34" cy="17.32" r="3.1" fill="#fff"/><path d="M10.57 18.23A2.93 2.93 0 0 0 16.25 17.54Q13.9 21.23 10.57 18.23" stroke="none" fill="#d2e3ed"/><ellipse cx="14.84" cy="17.14" rx=".63" ry=".82" fill="#0b1621" stroke="none"/><circle fill="#fff" stroke="none" cx="14.66" cy="16.82" r=".18"/></g>
+<g transform="translate(0.97 -6.96)"><path class="arm" transform="rotate(42)" fill="#fff" d="M-.41 0C-.42 1.1-.58 3.08 0 3.08S.42 1.1.41 0Z"/></g></g>
+</g>
+</g>
+</g>
+<g transform="translate(287.6 75.6) scale(9.2)"><g stroke="#000" stroke-width=".21" stroke-linejoin="round"><path fill="#fff" d="M-3 1h1V0h1v-1h2v-2h1v1h1v1H1v2H0v1h-1v1h-2Z" class="carrot"/><path fill="#fff" d="M-3 1h1V0h1v-1h2v-2h1v1h1v1H1v2H0v1h-1v1h-2Z" class="carrot next" opacity="0"/></g>
+</g>
+<g transform="translate(366 38) scale(1.04)"><g class="word" fill="#91d6d6"><path d="M39.85 53.45Q39.85 49.6 37.1 47.45Q34.4 45.3 27.55 43Q20.7 40.7 16.35 38.55Q2.2 31.6 2.2 19.45Q2.2 13.4 5.7 8.75Q9.25 4.15 15.7 1.55Q22.15-1 30.2-1Q38.05-1 44.3 1.8Q50.5 4.6 53.95 9.75Q57.4 14.95 57.4 21.6H39.9Q39.9 17.15 37.2 14.7Q34.45 12.25 29.8 12.25Q25.1 12.25 22.4 14.3Q19.65 16.4 19.65 19.6Q19.65 22.4 22.65 24.65Q25.65 26.95 33.2 29.35Q40.75 31.8 45.6 34.6Q57.4 41.4 57.4 53.35Q57.4 62.9 50.2 68.35Q43 73.8 30.45 73.8Q21.6 73.8 14.4 70.6Q7.25 67.45 3.65 61.9Q0 56.4 0 49.2H17.6Q17.6 55.05 20.6 57.8Q23.65 60.6 30.45 60.6Q34.8 60.6 37.3 58.7Q39.85 56.85 39.85 53.45Z" style="animation-delay:0.655s"/><path d="M111.65 41.95H84.05V59.3H116.65V72.8H66.5V0H116.75V13.55H84.05V28.9H111.65Z" style="animation-delay:2.735s"/><path d="M123.9 72.8V0H147.35Q157 0 164.7 4.4Q172.4 8.75 176.75 16.7Q181.05 24.7 181.1 34.6V37.95Q181.1 47.95 176.9 55.9Q172.65 63.8 165 68.3Q157.3 72.75 147.85 72.8ZM141.45 13.55V59.3H147.55Q155.1 59.3 159.15 53.9Q163.2 48.55 163.2 37.95V34.8Q163.2 24.25 159.15 18.9Q155.1 13.55 147.35 13.55Z" style="animation-delay:1.695s"/><path d="M216.85 31.6 230.25 0H249.2L225.75 46.65V72.8H207.95V46.65L184.55 0H203.4Z" style="animation-delay:0.77s"/><path d="M315.45 72.8H298V42.4H272.15V72.8H254.6V0H272.15V28.9H298V0H315.45Z" style="animation-delay:2.829s"/></g>
+</g>
+
+</svg>

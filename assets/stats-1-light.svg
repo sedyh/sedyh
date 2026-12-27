@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="62" viewBox="0 0 370 62" role="img">
+<title>Stars 1.2k, Commits 577, Pull requests 20</title>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<path transform="translate(31.75 11)" fill="none" stroke="#956112" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" d="M8 1.2 10.1 5.5 15 6.1 11.5 9.5 12.35 14.4 8 12.05 3.65 14.4 4.5 9.5 1 6.1 5.9 5.5Z"/>
+<text x="73" y="26" text-anchor="middle" fill="#182b37" font-size="19" font-weight="650" textLength="38.5" lengthAdjust="spacingAndGlyphs">1.2k</text>
+<text x="62" text-anchor="middle" y="46" fill="#4b5a68" font-size="13">Stars</text>
+<path transform="translate(157.75 11)" fill="none" stroke="#096e77" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" d="M1 8H4M12 8H15M12 8A4 4 0 1 1 4 8A4 4 0 0 1 12 8Z"/>
+<text x="196.25" y="26" text-anchor="middle" fill="#182b37" font-size="19" font-weight="650" textLength="33" lengthAdjust="spacingAndGlyphs">577</text>
+<text x="185" text-anchor="middle" y="46" fill="#4b5a68" font-size="13">Commits</text>
+<path transform="translate(286.25 11)" fill="none" stroke="#096e77" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" d="M3 5V11M5 3A2 2 0 1 1 1 3A2 2 0 1 1 5 3ZM5 13A2 2 0 1 1 1 13A2 2 0 1 1 5 13ZM9 3H11Q13 3 13 5V11M11 1 9 3 11 5M15 13A2 2 0 1 1 11 13A2 2 0 1 1 15 13Z"/>
+<text x="319.25" y="26" text-anchor="middle" fill="#182b37" font-size="19" font-weight="650" textLength="22" lengthAdjust="spacingAndGlyphs">20</text>
+<text x="308" text-anchor="middle" y="46" fill="#4b5a68" font-size="13">Pull requests</text>
+</g></svg>

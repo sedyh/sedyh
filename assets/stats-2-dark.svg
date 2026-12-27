@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="62" viewBox="0 0 370 62" role="img">
+<title>81 issues, contributions to 39 other public repositories, rank A+</title>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<path transform="translate(41 11)" fill="none" stroke="#91d6d6" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" d="M15 8A7 7 0 1 1 1 8A7 7 0 1 1 15 8ZM9 8A1 1 0 1 1 7 8A1 1 0 1 1 9 8Z"/>
+<text x="74" y="26" text-anchor="middle" fill="#edf4fa" font-size="19" font-weight="650" textLength="22" lengthAdjust="spacingAndGlyphs">81</text>
+<text x="62" text-anchor="middle" y="46" fill="#a9b5c4" font-size="13">Issues</text>
+<path transform="translate(163.25 11)" fill="none" stroke="#91d6d6" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" d="M3 12V3Q3 1 5 1H13V11H5Q3 11 3 13Q3 15 5 15H13V11M6 4V8"/>
+<text x="194.25" y="26" text-anchor="middle" fill="#edf4fa" font-size="19" font-weight="650" textLength="22" lengthAdjust="spacingAndGlyphs">39</text>
+<text x="185" text-anchor="middle" y="46" fill="#a9b5c4" font-size="13">Repos</text>
+<path transform="translate(285.5 11)" fill="none" stroke="#f0ca82" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" d="M4 1H12V5Q12 10 8 10Q4 10 4 5ZM4 3H1Q1 8 5 8M12 3H15Q15 8 11 8M8 10V14M5 15H11"/>
+<text x="319.5" y="26" text-anchor="middle" fill="#edf4fa" font-size="19" font-weight="650" textLength="24" lengthAdjust="spacingAndGlyphs">A+</text>
+<text x="308" text-anchor="middle" y="46" fill="#a9b5c4" font-size="13">Rank</text>
+</g></svg>
